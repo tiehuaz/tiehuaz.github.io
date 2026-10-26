@@ -124,7 +124,7 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
 
   <ul class="pub-list">
       <li>
-      Peiheng Jian, Zhenwei Wang, <strong>Tiehua Zhang</strong>, Lei Zhang, Zhishu Shen, Ruibin Bai, Zhijun Ding.<br>
+      Peiheng Jian, Zhenwei Wang, <strong>Tiehua Zhang*</strong>, Lei Zhang, Zhishu Shen, Ruibin Bai, Zhijun Ding.<br>
       <strong>TRCM: Topology-Aware Route-Consistency Modeling for Robust Neural Vehicle Routing</strong> (<strong>🏆 <span style="color: #b8860b;">Best Paper Award</span></strong>)<br>
       <em>World Young Scientist Summit (WYSS), 2026</em>.
       </li>
