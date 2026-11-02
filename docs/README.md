@@ -36,7 +36,7 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
 ---
 
 ## News
-- **[10/2026]**: Our paper **TRCM: Topology-Aware Route-Consistency Modeling for Robust Neural Vehicle Routing** has received the **Best Paper Award** at the **2026 World Young Scientist Summit (WYSS 2026)**! Congrats to Zhenwei and Peiheng (undergraduate student).
+- **[10/2026]**: Our paper **TRCM: Topology-Aware Route-Consistency Modeling for Robust Neural Vehicle Routing** has received the **Excellent Paper Award** at the **2026 World Young Scientist Summit (WYSS 2026)**! Congrats to Zhenwei and Peiheng (undergraduate student).
 - **[10/2026]**: [New survey](https://doi.org/10.2139/ssrn.7591280) released: **Large Language Models for Human Mobility: A Survey from an Agent Perspective** — a collaboration across 9 universities and 2 industry partners globally.
 - **[09/2026]**: I’ve been awarded **ACM Shanghai Rising Star Award**! I’m grateful to the colleagues, mentors, collaborators, and friends who have supported and inspired me along the way.
 - **[09/2026]**: I’ve been elevated to **IEEE Senior Member**! 
@@ -410,25 +410,8 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
 
 ---
 
-[comment]: <> (## Projects)
-
-[comment]: <> (### Project Alpha)
-
-[comment]: <> (A short description of your project. Explain what problem it solves, why it matters,)
-
-[comment]: <> (and what users can find on the project page.)
-
-[comment]: <> (- Project page: [https://example.com]&#40;https://example.com&#41;)
-
-[comment]: <> (- Code: [https://github.com/yourname/project-alpha]&#40;https://github.com/yourname/project-alpha&#41;)
-
-[comment]: <> (### Project Beta)
-
-[comment]: <> (Another short description. You can also include images, demos, datasets, or benchmarks here.)
-
-[comment]: <> (---)
-
 ## Awards & Honors
+- World Young Scientist Summit Excellent Paper Award, 2026
 - ACM Shanghai Rising Star Award, 2026
 - Shanghai Science & Technology 35 Under 35 (S&T35), 2025
 - Shanghai Pudong New Area Pearl Elite Award, 2024
