@@ -462,59 +462,24 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
 [comment]: <> (If you're interested in collaborating, please send me a short email introducing your **background, research interests, and potential topics you'd like to explore**. 📧 **[tiehuaz@hotmail.com]&#40;mailto:tiehuaz@hotmail.com&#41;**)
 ## Students & Collaborators
 
-<div style="
-  margin: 1.5rem 0 2rem 0;
-  padding: 1.6rem 1.8rem;
-  border: 1px solid #e5e7eb;
-  border-radius: 14px;
-  background: #fafbfc;
-">
+<div class="collaboration-card">
 
-  <p style="margin-top: 0; font-size: 1.05rem; line-height: 1.7;">
-    I'm happy to collaborate with students and researchers interested in
-    <strong>LLM/SLM Synergistic Learning</strong>,
-    <strong>Distributed/Federated Learning</strong>,
-    <strong>Edge Computing/Intelligence</strong>, and
-    <strong>Graph Learning</strong>.
-  </p>
+I'm happy to collaborate with students and researchers interested in **LLM/SLM Synergistic Learning**, **Distributed/Federated Learning**, **Edge Computing/Intelligence**, and **Graph Learning**.
 
-  <div style="
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 1.2rem 0 1.4rem 0;
-  ">
-    <span style="padding: 6px 12px; border-radius: 999px; background: #eef4ff; color: #2563eb;">
-      LLM / SLM
-    </span>
-    <span style="padding: 6px 12px; border-radius: 999px; background: #eef4ff; color: #2563eb;">
-      Distributed Learning
-    </span>
-    <span style="padding: 6px 12px; border-radius: 999px; background: #eef4ff; color: #2563eb;">
-      Edge Intelligence
-    </span>
-    <span style="padding: 6px 12px; border-radius: 999px; background: #eef4ff; color: #2563eb;">
-      Graph Learning
-    </span>
-  </div>
-
-  <div style="
-    padding: 1rem 1.2rem;
-    border-left: 4px solid #2563eb;
-    background: #f3f7ff;
-    border-radius: 8px;
-  ">
-    <strong>Interested in working together?</strong><br>
-    Please send me an email with a short introduction to your
-    <strong>background</strong>, <strong>research interests</strong>,
-    and any topics you'd like to explore.
-    <div style="margin-top: 0.8rem;">
-      📧 <a href="mailto:tiehuaz@hotmail.com"><strong>tiehuaz@hotmail.com</strong></a>
-    </div>
-  </div>
-
+<div class="research-tags">
+  <span>LLM / SLM</span>
+  <span>Distributed Learning</span>
+  <span>Edge Intelligence</span>
+  <span>Graph Learning</span>
 </div>
 
+<div class="collaboration-contact">
+  <strong>Interested in working together?</strong>
+  <p>Please send me an email with a short introduction to your <strong>background</strong>, <strong>research interests</strong>, and any topics you'd like to explore.</p>
+  <a href="mailto:tiehuaz@hotmail.com">✉ tiehuaz@hotmail.com ↗</a>
+</div>
+
+</div>
 
 
 ---
