@@ -36,6 +36,8 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
 ---
 
 ## News
+- **[11/2026]**: I was invited to give a talk titled “From Heterogeneous Relations to Spatiotemporal Decision-Making: The Development of Graph Learning” at the **2026 Annual Symposium on Artificial Intelligence and Robotics for Young Scholars** at Tsinghua University.
+- **[11/2026]**: I delivered a keynote address titled “The Next Frontier of AI: From Generating Answers to Creating Value” at the [2026 China Automotive Dealer Summit](https://www.sohu.com/a/1107873688_121789275). Thanks for the invitation!
 - **[10/2026]**: Our paper **TRCM: Topology-Aware Route-Consistency Modeling for Robust Neural Vehicle Routing** has received the **Excellent Paper Award** at the **2026 World Young Scientist Summit (WYSS 2026)**! Congrats to Zhenwei and Peiheng (undergraduate student).
 - **[10/2026]**: [New survey](https://doi.org/10.2139/ssrn.7591280) released: **Large Language Models for Human Mobility: A Survey from an Agent Perspective** — a collaboration across 9 universities and 2 industry partners globally.
 - **[09/2026]**: I’ve been awarded **ACM Shanghai Rising Star Award**! I’m grateful to the colleagues, mentors, collaborators, and friends who have supported and inspired me along the way.
