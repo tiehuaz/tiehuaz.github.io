@@ -36,6 +36,7 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
 ---
 
 ## News
+- **[12/2026]**: One paper accepted by **Computer Networks**, Congrats to all collaborators!
 - **[11/2026]**: I was invited to give a talk titled “From Heterogeneous Relations to Spatiotemporal Decision-Making: The Development of Graph Learning” at the **2026 Annual Symposium on Artificial Intelligence and Robotics for Young Scholars** at Tsinghua University.
 - **[11/2026]**: I delivered a keynote address titled “The Next Frontier of AI: From Generating Answers to Creating Value” at the [2026 China Automotive Dealer Summit](https://www.sohu.com/a/1107873688_121789275). Thanks for the invitation!
 - **[10/2026]**: Our paper **TRCM: Topology-Aware Route-Consistency Modeling for Robust Neural Vehicle Routing** has received the **Excellent Paper Award** at the **2026 World Young Scientist Summit (WYSS 2026)**! Congrats to Zhenwei and Peiheng (undergraduate student).
@@ -125,6 +126,11 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
   <summary><span class="pub-year">2026</span></summary>
 
   <ul class="pub-list">
+      <li>
+      Wenbo Wu, Cheng Tan, Zhishu Shen, Kangcheng Yang, Qiushi Zheng, <strong>Tiehua Zhang</strong>, Fidan Mehmeti, Jiong Jin<br>
+      <strong>A Role-Aware Federated Learning Framework Against Poisoning Attacks in Space Computing Networks</strong> (<strong>🏆 <span style="color: #b8860b;">Best Paper Award</span></strong>)<br>
+      <em>Computer Networks, 2026</em>.
+      </li>
       <li>
       Peiheng Jian, Zhenwei Wang, <strong>Tiehua Zhang*</strong>, Lei Zhang, Zhishu Shen, Ruibin Bai, Zhijun Ding.<br>
       <strong>TRCM: Topology-Aware Route-Consistency Modeling for Robust Neural Vehicle Routing</strong> (<strong>🏆 <span style="color: #b8860b;">Best Paper Award</span></strong>)<br>
