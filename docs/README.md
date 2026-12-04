@@ -128,7 +128,7 @@ Commendation) and the Swinburne Research Excellence Award (HDR), etc.
   <ul class="pub-list">
       <li>
       Wenbo Wu, Cheng Tan, Zhishu Shen, Kangcheng Yang, Qiushi Zheng, <strong>Tiehua Zhang</strong>, Fidan Mehmeti, Jiong Jin<br>
-      <strong>A Role-Aware Federated Learning Framework Against Poisoning Attacks in Space Computing Networks</strong> (<strong>🏆 <span style="color: #b8860b;">Best Paper Award</span></strong>)<br>
+      <strong>A Role-Aware Federated Learning Framework Against Poisoning Attacks in Space Computing Networks</strong>.<br>
       <em>Computer Networks, 2026</em>.
       </li>
       <li>
