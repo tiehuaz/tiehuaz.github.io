@@ -12,8 +12,8 @@ module.exports = {
     nav: [
       { text: "Home", link: "/" },
       { text: "Google Scholar", link: "https://scholar.google.com/citations?hl=en&user=kFrxPKUAAAAJ&view_op=list_works&sortby=pubdate" },
-      { text: "ORCID", link: "https://orcid.org/0000-0002-7195-4472" },
-      { text: "CV", link: "/cv.pdf" }
+      { text: "ResearchGate", link: "https://www.researchgate.net/profile/Tiehua-Zhang-2" },
+      { text: "ORCID", link: "https://orcid.org/0000-0002-7195-4472" }
     ]
   },
   markdown: {
